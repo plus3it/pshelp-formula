@@ -1,5 +1,4 @@
 [![license](https://img.shields.io/github/license/plus3it/pshelp-formula.svg)](./LICENSE)
-[![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/github/plus3it/pshelp-formula?branch=master&svg=true)](https://ci.appveyor.com/project/plus3it/pshelp-formula)
 
 # pshelp-formula
 
@@ -58,7 +57,7 @@ To update the pshelp files in this git repo:
     -   windows defender
     -   windows subsystem for linux (ws2019)
 -   Repeat the above steps for ws2019, using the list above to select features.
--   Purge the `pshelp/files/pshelp-content` directory in this repo of all files
+-   Purge the `pshelp/content` directory in this repo of all files
 -   Copy the pshelp files from ws2012r2, ws2016, and ws2019 to that directory
 -   Commit the change
 -   Test the formula on ws2012r2, ws2016, ws2019, and win10
